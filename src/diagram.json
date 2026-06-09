@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "author": "OrbitalFire - FIAP GS 2026",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-servo", "id": "servoBraco", "top": -120, "left": 200,
+      "attrs": { "hornColor": "#ccc" } },
+    { "type": "wokwi-servo", "id": "servoGarra", "top": 0, "left": 200,
+      "attrs": { "hornColor": "#88f" } },
+    { "type": "wokwi-led", "id": "led1", "top": -60, "left": -120,
+      "attrs": { "color": "green" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -20, "left": -120,
+      "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "uno:9",  "servoBraco:PWM", "orange", [ "v0" ] ],
+    [ "uno:5V", "servoBraco:V+",  "red",    [ "v0" ] ],
+    [ "uno:GND.1", "servoBraco:GND", "black", [ "v0" ] ],
+
+    [ "uno:10", "servoGarra:PWM", "orange", [ "v0" ] ],
+    [ "uno:5V", "servoGarra:V+",  "red",    [ "v0" ] ],
+    [ "uno:GND.2", "servoGarra:GND", "black", [ "v0" ] ],
+
+    [ "uno:7", "r1:1", "green", [ "v0" ] ],
+    [ "r1:2", "led1:A", "green", [ "v0" ] ],
+    [ "led1:C", "uno:GND.3", "black", [ "v0" ] ]
+  ]
+}

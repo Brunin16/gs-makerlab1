@@ -1,0 +1,3 @@
+Imagens do projeto:
+- modelo_3d_iso.png / modelo_3d_frente.png  -> renders da garra (gerados do garra.scad)
+- ADICIONE AQUI: print do circuito montado no Wokwi/Tinkercad (ex.: circuito_wokwi.png)
